@@ -52,3 +52,17 @@ endif()
 
 ########### install files ###############
 install(TARGETS oxygen-demo${QT_MAJOR_VERSION} ${KDE_INSTALL_TARGETS_DEFAULT_ARGS})
+
+if (BUILD_QT6)
+    add_test(NAME oxygen_demo_smoketest6 COMMAND oxygen-demo6 -style Oxygen --smoke-test)
+    set_tests_properties(oxygen_demo_smoketest6 PROPERTIES
+        ENVIRONMENT_MODIFICATION QT_PLUGIN_PATH=path_list_prepend:${CMAKE_BINARY_DIR}/bin
+    )
+endif()
+
+if (BUILD_QT5)
+    add_test(NAME oxygen_demo_smoketest5 COMMAND oxygen-demo5 -style Oxygen --smoke-test)
+    set_tests_properties(oxygen_demo_smoketest5 PROPERTIES
+        ENVIRONMENT_MODIFICATION QT_PLUGIN_PATH=path_list_prepend:${CMAKE_BINARY_DIR}/bin
+    )
+endif()
