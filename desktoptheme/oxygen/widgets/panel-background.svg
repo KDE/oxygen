@@ -1452,15 +1452,15 @@
      borderopacity="1.0"
      inkscape:pageopacity="1"
      inkscape:pageshadow="2"
-     inkscape:zoom="2.8284271"
-     inkscape:cx="49.851029"
-     inkscape:cy="40.65864"
+     inkscape:zoom="5.6568542"
+     inkscape:cx="53.651728"
+     inkscape:cy="54.535611"
      inkscape:current-layer="layer1"
      showgrid="true"
      inkscape:grid-bbox="true"
      inkscape:document-units="px"
-     inkscape:window-width="2048"
-     inkscape:window-height="1060"
+     inkscape:window-width="1920"
+     inkscape:window-height="1027"
      inkscape:window-x="0"
      inkscape:window-y="0"
      width="148px"
@@ -1726,7 +1726,7 @@
     </g>
     <g
        transform="matrix(-0.99999995,0,0,-0.94263176,247,247.9809)"
-       id="g494"
+       id="mask-north-bottomright"
        inkscape:label="#mask-north-bottomright">
       <path
          style="opacity:1;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1.02998;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:1.0878;stroke-opacity:1"
