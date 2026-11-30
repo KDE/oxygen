@@ -114,6 +114,10 @@ block(SCOPE_FOR VARIABLES)
     Completion
     FrameworkIntegration
     WindowSystem)
+
+    if(KF6_VERSION VERSION_GREATER_EQUAL "6.33.0")
+        add_definitions(-DQT_NO_QPAIR)
+    endif()
     find_package(Plasma ${PROJECT_DEP_VERSION} REQUIRED)
 
     # https://bugreports.qt.io/browse/QTBUG-114706

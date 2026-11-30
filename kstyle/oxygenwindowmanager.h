@@ -187,7 +187,7 @@ private:
     int _dragDelay;
 
     //* wrapper for exception id
-    class ExceptionId : public QPair<QString, QString>
+    class ExceptionId : public std::pair<QString, QString>
     {
     public:
         //* constructor

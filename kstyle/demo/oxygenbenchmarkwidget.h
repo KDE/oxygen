@@ -17,9 +17,9 @@
 
 #include <KPageDialog>
 #include <QCheckBox>
-#include <QPair>
 #include <QVector>
 #include <QWidget>
+#include <utility>
 
 namespace Oxygen
 {
@@ -64,7 +64,7 @@ private:
 
     //! map checkboxes to demo widgets
     using ItemPointer = WeakPointer<KPageWidgetItem>;
-    using ItemPair = QPair<QCheckBox *, ItemPointer>;
+    using ItemPair = std::pair<QCheckBox *, ItemPointer>;
     using ItemList = QVector<ItemPair>;
     ItemList _items;
 };

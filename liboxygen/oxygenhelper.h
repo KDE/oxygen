@@ -101,7 +101,7 @@ private:
 template<typename T>
 class FIFOCache
 {
-    using CachePair = QPair<quint64, T>;
+    using CachePair = std::pair<quint64, T>;
 
 public:
     //* constructor

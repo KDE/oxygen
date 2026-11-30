@@ -105,7 +105,7 @@ private Q_SLOTS:
 
 private:
     //* return the rect in which caption will be drawn
-    QPair<QRect, Qt::Alignment> captionRect(void) const;
+    std::pair<QRect, Qt::Alignment> captionRect(void) const;
 
     void createButtons();
 
