@@ -44,6 +44,7 @@
                 "Name[tr]": "Oksijen Projesi",
                 "Name[ug]": "ئوكسىگېن قۇرۇلۇشى",
                 "Name[uk]": "Проєкт Oxygen",
+                "Name[uz]": "Oxygen loyihasi",
                 "Name[zh_CN]": "Oxygen 轻氧项目",
                 "Name[zh_TW]": "Oxygen 專案"
             }
@@ -86,6 +87,7 @@
         "Description[tr]": "Temiz hava",
         "Description[ug]": "ساپ ھاۋادىن نەپەسلىنىش",
         "Description[uk]": "Ковток свіжого повітря",
+        "Description[uz]": "Toza havo nafasi",
         "Description[zh_CN]": "清新空气般淡雅的主题",
         "Description[zh_TW]": "新鮮空氣",
         "EnabledByDefault": true,
@@ -128,6 +130,7 @@
         "Name[tr]": "Hava",
         "Name[ug]": "ھاۋا",
         "Name[uk]": "Повітря",
+        "Name[uz]": "Air",
         "Name[zh_CN]": "Air 空幻",
         "Name[zh_TW]": "Air",
         "Version": "@KF_VERSION@",

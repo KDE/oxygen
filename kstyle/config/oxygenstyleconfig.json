@@ -42,6 +42,7 @@
         "Description[tr]": "Araç takımlarının görünüşünü değiştir",
         "Description[ug]": "كۆزنەك ئەپچىنىڭ قىياپىتىنى ئۆزگەرتىدۇ",
         "Description[uk]": "Зміна вигляду віджетів",
+        "Description[uz]": "Vidjetlarning taşqi körinişini özgartiriş",
         "Description[zh_CN]": "修改窗口部件外观",
         "Description[zh_TW]": "修改元件的外觀",
         "Icon": "preferences-desktop-theme",
@@ -87,6 +88,7 @@
         "Name[tr]": "Oksijen Araç Takımı Stili",
         "Name[ug]": "ئوكسىگېن كۆزنەك ئەپچە ئۇسلۇبى",
         "Name[uk]": "Стиль віджетів Oxygen",
+        "Name[uz]": "Oxygen vidjetlar uslubi",
         "Name[zh_CN]": "Oxygen 轻氧窗口部件风格",
         "Name[zh_TW]": "Oxygen 元件樣式"
     }
