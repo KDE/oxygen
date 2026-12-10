@@ -27,9 +27,7 @@ target_link_libraries(kcm_oxygendecoration
         KF6::ConfigCore
         KF6::CoreAddons
         KF6::ConfigWidgets
-        KF6::GuiAddons
         KF6::I18n
-        KF6::IconThemes
         KF6::KCMUtils
         KF6::WindowSystem
         oxygenstyle6

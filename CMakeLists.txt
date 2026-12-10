@@ -110,7 +110,6 @@ block(SCOPE_FOR VARIABLES)
     GuiAddons
     KCMUtils
     WidgetsAddons
-    Service
     Completion
     FrameworkIntegration
     WindowSystem)
