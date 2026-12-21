@@ -44,6 +44,7 @@
                 "Name[sv]": "Oxygen-gruppen",
                 "Name[tr]": "Oksijen Takımı",
                 "Name[uk]": "Команда Oxygen",
+                "Name[uz]": "Oxygen jamoasi",
                 "Name[zh_CN]": "Oxygen 轻氧团队",
                 "Name[zh_TW]": "Oxygen 開發團隊"
             }
@@ -89,6 +90,7 @@
         "Description[sv]": "Oxygen-skrivbordsdesignspråk",
         "Description[tr]": "Oksijen Masaüstü Tasarım Dili",
         "Description[uk]": "Мова компонування стільниці Oxygen",
+        "Description[uz]": "Oxygen iş stoli dizayn tili",
         "Description[zh_CN]": "Oxygen 轻氧桌面设计语言",
         "Description[zh_TW]": "Oxygen 桌面設計語言",
         "Id": "org.kde.oxygenlight",
@@ -124,6 +126,7 @@
         "Name[sv]": "Oxygen ljus",
         "Name[tr]": "Oksijen Açık",
         "Name[uk]": "Світла Oxygen",
+        "Name[uz]": "Oxygen oç rangli",
         "Name[zh_CN]": "Oxygen 轻氧浅色",
         "Name[zh_TW]": "Oxygen Light",
         "Website": "http://www.kde.org"

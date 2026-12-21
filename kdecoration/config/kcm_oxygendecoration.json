@@ -41,6 +41,7 @@
         "Description[sv]": "Ändra utseende på fönsterdekorationer",
         "Description[tr]": "Pencere dekorasyonlarının görünüşünü değiştir",
         "Description[uk]": "Внесення змін до обрамлення вікон",
+        "Description[uz]": "Oyna bezaklarining taşqi körinişini özgartiriş",
         "Description[zh_CN]": "调整窗口装饰外观",
         "Description[zh_TW]": "修改視窗裝飾的外觀",
         "Icon": "preferences-system-windows",
@@ -85,6 +86,7 @@
         "Name[sv]": "Oxygen-fönsterdekoration",
         "Name[tr]": "Oksijen Pencere Dekorasyonu",
         "Name[uk]": "Декорації вікон Oxygen",
+        "Name[uz]": "Oxygen oyna bezaklari",
         "Name[zh_CN]": "Oxygen 轻氧窗口装饰",
         "Name[zh_TW]": "Oxygen 視窗裝飾"
     },
@@ -127,6 +129,7 @@
     "X-KDE-Keywords[sv]": "oxygen,dekoration",
     "X-KDE-Keywords[tr]": "oksijen,oxygen,dekorasyon",
     "X-KDE-Keywords[uk]": "oxygen,decoration,декорація,обрамлення",
+    "X-KDE-Keywords[uz]": "oxygen,bezak",
     "X-KDE-Keywords[zh_CN]": "oxygen,decoration,qingyang,yangqi,zhuangshi,轻氧,氧气,装饰",
     "X-KDE-Keywords[zh_TW]": "oxygen,裝飾"
 }

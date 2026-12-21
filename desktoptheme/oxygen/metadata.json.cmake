@@ -43,6 +43,7 @@
                 "Name[sv]": "Oxygen-projektet",
                 "Name[tr]": "Oksijen Projesi",
                 "Name[uk]": "Проєкт Oxygen",
+                "Name[uz]": "Oxygen loyihasi",
                 "Name[zh_CN]": "Oxygen 轻氧项目",
                 "Name[zh_TW]": "Oxygen 專案"
             }
@@ -88,6 +89,7 @@
         "Description[sv]": "Tema skapat med Oxygen-stilen",
         "Description[tr]": "Oksijen biçeminde yapılmış tema",
         "Description[uk]": "Тему виконано у стилі Oxygen",
+        "Description[uz]": "Oxygen uslubida yaratilgan mavzu",
         "Description[zh_CN]": "Oxygen 轻氧风格的主题",
         "Description[zh_TW]": "以 Oxygen 風格所做的主題",
         "EnabledByDefault": true,
@@ -142,6 +144,7 @@
         "Name[tr]": "Oksijen",
         "Name[ug]": "ئوكسىگېن",
         "Name[uk]": "Oxygen",
+        "Name[uz]": "Oxygen",
         "Name[zh_CN]": "Oxygen 轻氧",
         "Name[zh_TW]": "Oxygen",
         "Version": "@KF6_MIN_VERSION@",

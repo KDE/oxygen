@@ -44,6 +44,7 @@
                 "Name[sv]": "Oxygen-gruppen",
                 "Name[tr]": "Oksijen Takımı",
                 "Name[uk]": "Команда Oxygen",
+                "Name[uz]": "Oxygen jamoasi",
                 "Name[zh_CN]": "Oxygen 轻氧团队",
                 "Name[zh_TW]": "Oxygen 開發團隊"
             }
@@ -81,6 +82,7 @@
         "Description[sv]": "Air-skrivbordsdesignspråk",
         "Description[tr]": "Hava Masaüstü Tasarım Dili",
         "Description[uk]": "Мова компонування стільниці Air",
+        "Description[uz]": "Air iş stoli dizayn tili",
         "Description[zh_CN]": "Air 空幻桌面设计语言",
         "Description[zh_TW]": "Air 桌面設計語言",
         "Id": "org.kde.air",
@@ -120,6 +122,7 @@
         "Name[sv]": "Air",
         "Name[tr]": "Hava",
         "Name[uk]": "Повітря",
+        "Name[uz]": "Air",
         "Name[zh_CN]": "Air 空幻",
         "Name[zh_TW]": "Air",
         "Website": "http://www.kde.org"
