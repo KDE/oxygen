@@ -11,7 +11,7 @@ Theme=oxygen
 name=oxygen
 
 [kcminputrc][Mouse]
-cursorTheme=Oxygen_Black
+cursorTheme=Oxygen_Zion
 
 [kwinrc][org.kde.kdecoration2]
 library=org.kde.oxygen
