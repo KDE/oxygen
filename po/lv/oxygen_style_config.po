@@ -8,21 +8,22 @@
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Rūdofls Mazurs <rudolfs.mazurs@gmail.com>, 2011.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kstyle_config\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:53+0000\n"
-"PO-Revision-Date: 2024-01-25 09:49+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 23.08.4\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Lokalize 23.08.4\n"
 
 #: main.cpp:24 main.cpp:28
 #, kde-format
@@ -32,7 +33,7 @@ msgstr "„Oxygen“ iestatījumi"
 #: oxygenanimationconfigwidget.cpp:33
 #, kde-format
 msgid "Focus, mouseover and widget state transition"
-msgstr "Fokuss, peles rādītājs virs un logdaļas stāvokļa pāreja"
+msgstr "Fokuss, peles rādītājs virs un logrīka stāvokļa pāreja"
 
 #: oxygenanimationconfigwidget.cpp:34
 #, kde-format
@@ -40,9 +41,8 @@ msgid ""
 "Configure widgets' focus and mouseover highlight animation, as well as "
 "widget enabled/disabled state transition"
 msgstr ""
-"Konfigurēt logdaļas fokusu un izcelšanas animāciju, kad peles rādītājs ir "
-"virs objekta. Tāpat arī logdaļas stāvokļa pāreju starp aktivēšanu un "
-"deaktivēšanu"
+"Konfigurēt logrīku fokusa un peles rādītāja izcelšanas animāciju, kā arī "
+"logrīka stāvokļa pāreju starp ieslēgtu un izslēgtu"
 
 #: oxygenanimationconfigwidget.cpp:38
 #, kde-format
@@ -192,7 +192,7 @@ msgstr "Dialoglodziņš"
 #: ui/oxygenstyleconfig.ui:45
 #, kde-format
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, _windowDragMode)
 #: ui/oxygenstyleconfig.ui:52
@@ -204,7 +204,7 @@ msgstr "Vilkt logus tikai no virsraksta joslas"
 #: ui/oxygenstyleconfig.ui:57
 #, kde-format
 msgid "Drag windows from titlebar, menubar and toolbars"
-msgstr "Vilkt logus no virsraksta joslas, izvēles joslas un rīkjoslām"
+msgstr "Vilkt logus no virsraksta joslas, izvēlņu joslas un rīkjoslām"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, _windowDragMode)
 #: ui/oxygenstyleconfig.ui:62
@@ -216,7 +216,7 @@ msgstr "Vilkt logus no visiem tukšajiem laukumiem"
 #: ui/oxygenstyleconfig.ui:70
 #, kde-format
 msgid "Keyboard accelerators visibility:"
-msgstr "Redzami tastatūras paātrinājumi:"
+msgstr "Tastatūras paātrinātāju redzamība:"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, _mnemonicsMode)
 #: ui/oxygenstyleconfig.ui:84
@@ -303,7 +303,7 @@ msgstr "Mazs"
 #, kde-format
 msgctxt "triangle size"
 msgid "Normal"
-msgstr "Normāls"
+msgstr "Parasts"
 
 #. i18n: ectx: property (text), widget (QCheckBox, _viewDrawFocusIndicator)
 #: ui/oxygenstyleconfig.ui:256
@@ -321,7 +321,7 @@ msgstr "Ritjoslas"
 #: ui/oxygenstyleconfig.ui:272
 #, kde-format
 msgid "Scrollbar wi&dth:"
-msgstr "Ritjoslu platums:"
+msgstr "Ritjoslu &platums:"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, _scrollBarWidth)
 #: ui/oxygenstyleconfig.ui:310
@@ -392,17 +392,14 @@ msgid "Use selec&tion color (subtle)"
 msgstr "Lietot iezīmēšanas &krāsu (neuzkrītoša)"
 
 #, fuzzy
-#~| msgid "Draw keyboard accelerators"
 #~ msgid "Always Hide Keyboard Accelerators"
 #~ msgstr "Zīmēt tastatūras paātrinātājus"
 
 #, fuzzy
-#~| msgid "Draw keyboard accelerators"
 #~ msgid "Show Keyboard Accelerators When Needed"
 #~ msgstr "Zīmēt tastatūras paātrinātājus"
 
 #, fuzzy
-#~| msgid "Draw keyboard accelerators"
 #~ msgid "Always Show Keyboard Accelerators"
 #~ msgstr "Zīmēt tastatūras paātrinātājus"
 
@@ -449,7 +446,6 @@ msgstr "Lietot iezīmēšanas &krāsu (neuzkrītoša)"
 #~ msgstr "Trīsstūrveida koku paplašinātājs nevis +/-"
 
 #, fuzzy
-#~| msgid "Triangle size:"
 #~ msgid "Triangle si&ze:"
 #~ msgstr "Trīsstūra izmērs:"
 
@@ -522,7 +518,6 @@ msgstr "Lietot iezīmēšanas &krāsu (neuzkrītoša)"
 #~ msgstr "Rāda dažādu ierāmētu logdaļu izskatu"
 
 #, fuzzy
-#~| msgid "Shows the appearance of tab widgets"
 #~ msgid "Shows the appearance of MDI windows"
 #~ msgstr "Rāda cilnes logdaļas izskatu"
 
@@ -551,7 +546,6 @@ msgstr "Lietot iezīmēšanas &krāsu (neuzkrītoša)"
 #~ msgstr "Kaskāde"
 
 #, fuzzy
-#~| msgid "Toolbox"
 #~ msgid "Tools"
 #~ msgstr "Rīku kaste"
 
@@ -610,7 +604,6 @@ msgstr "Lietot iezīmēšanas &krāsu (neuzkrītoša)"
 #~ msgstr "Tikai teksts:"
 
 #, fuzzy
-#~| msgid "This is a sample text"
 #~ msgid "This is a normal, text only combo box"
 #~ msgstr "Šis ir parauga teksts"
 
@@ -627,37 +620,30 @@ msgstr "Lietot iezīmēšanas &krāsu (neuzkrītoša)"
 #~ msgstr "Lietot plakanas pogas"
 
 #, fuzzy
-#~| msgid "This is a sample text"
 #~ msgid "This is a normal, text and icon combo box"
 #~ msgstr "Šis ir parauga teksts"
 
 #, fuzzy
-#~| msgid "This is a sample text"
 #~ msgid "This is a normal, text only tool button"
 #~ msgstr "Šis ir parauga teksts"
 
 #, fuzzy
-#~| msgid "This is a sample text"
 #~ msgid "This is a normal, text and icon tool button"
 #~ msgstr "Šis ir parauga teksts"
 
 #, fuzzy
-#~| msgid "This is a sample text"
 #~ msgid "This is a normal, text only button"
 #~ msgstr "Šis ir parauga teksts"
 
 #, fuzzy
-#~| msgid "This is a sample text"
 #~ msgid "This is a normal, text only button with menu"
 #~ msgstr "Šis ir parauga teksts"
 
 #, fuzzy
-#~| msgid "This is a sample text"
 #~ msgid "This is a normal, text and icon button"
 #~ msgstr "Šis ir parauga teksts"
 
 #, fuzzy
-#~| msgid "This is a sample text"
 #~ msgid "This is a normal, text and icon button with menu"
 #~ msgstr "Šis ir parauga teksts"
 
