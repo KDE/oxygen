@@ -1367,7 +1367,7 @@ void StyleHelper::drawSliderSlab(QPainter &painter, const QColor &color, bool su
         // plain background
         QLinearGradient linearGradient(0, 3, 0, 21);
         linearGradient.setColorAt(0, light);
-        linearGradient.setColorAt(1, dark);
+        linearGradient.setColorAt(1, color);
 
         const QRectF r(3, 3, 15, 15);
         painter.setBrush(linearGradient);
@@ -1390,7 +1390,7 @@ void StyleHelper::drawSliderSlab(QPainter &painter, const QColor &color, bool su
         const qreal penWidth(1);
         QLinearGradient linearGradient(0, 3, 0, 30);
         linearGradient.setColorAt(0, light);
-        linearGradient.setColorAt(1, dark);
+        linearGradient.setColorAt(1, color);
 
         const QRectF r(3.5, 3.5, 14, 14);
         painter.setPen(QPen(linearGradient, penWidth));
