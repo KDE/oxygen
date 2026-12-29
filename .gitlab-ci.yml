@@ -27,6 +27,7 @@ build_qt5_ubuntu_26_04:
     - mkdir -p build
     - cmake -B build -G Ninja
     - cmake --build build
+    - export QT_QPA_PLATFORM=offscreen
     - ctest --test-dir build --output-on-failure --output-junit JUnitTestResults.xml
   artifacts:
     reports:
