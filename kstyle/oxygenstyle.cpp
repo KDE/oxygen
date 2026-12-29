@@ -3709,8 +3709,8 @@ bool Style::drawPanelButtonCommandPrimitive(const QStyleOption *option, QPainter
         }
 
     } else {
-        // match color to the window background
-        QColor buttonColor(_helper->backgroundColor(palette.color(QPalette::Button), widget, rect.center()));
+        // use raw button color without window background blending
+        QColor buttonColor(palette.color(QPalette::Button));
 
         // merge button color with highlight in case of default button
         if (enabled && buttonOption && (buttonOption->features & QStyleOptionButton::DefaultButton)) {
@@ -3786,8 +3786,8 @@ bool Style::drawPanelButtonToolPrimitive(const QStyleOption *option, QPainter *p
                 tiles &= ~TileSet::Right;
         }
 
-        // match button color to window background
-        const QColor buttonColor(_helper->backgroundColor(palette.color(QPalette::Button), widget, rect.center()));
+        // use raw button color without window background blending
+        const QColor buttonColor(palette.color(QPalette::Button));
 
         // render slab
         renderButtonSlab(painter, rect, buttonColor, styleOptions, opacity, mode, tiles);
@@ -4146,9 +4146,8 @@ bool Style::drawIndicatorCheckBoxPrimitive(const QStyleOption *option, QPainter 
     else
         checkBoxState = CheckOff;
 
-    // match button color to window background
+    // use raw button color without window background blending
     QPalette palette(option->palette);
-    palette.setColor(QPalette::Button, _helper->backgroundColor(palette.color(QPalette::Button), widget, rect.center()));
 
     // animation state: mouseOver has precedence over focus
     _animations->widgetStateEngine().updateState(widget, AnimationHover, mouseOver);
@@ -4189,9 +4188,8 @@ bool Style::drawIndicatorRadioButtonPrimitive(const QStyleOption *option, QPaint
     else
         checkBoxState = CheckOff;
 
-    // match button color to window background
+    // use raw button color without window background blending
     QPalette palette(option->palette);
-    palette.setColor(QPalette::Button, _helper->backgroundColor(palette.color(QPalette::Button), widget, rect.center()));
 
     // animation state: mouseOver has precedence over focus
     _animations->widgetStateEngine().updateState(widget, AnimationHover, mouseOver);
@@ -4231,9 +4229,9 @@ bool Style::drawIndicatorButtonDropDownPrimitive(const QStyleOption *option, QPa
     const bool sunken(enabled && (state & State_Sunken));
     const bool reverseLayout(option->direction == Qt::RightToLeft);
 
-    // match button color to window background
+    // use raw button color without window background blending
     const QColor highlight(_helper->hoverColor(palette));
-    const QColor background(_helper->backgroundColor(palette.color(QPalette::Button), widget, rect.center()));
+    const QColor background(palette.color(QPalette::Button));
     StyleOptions styleOptions;
     if (hasFocus)
         styleOptions |= Focus;
@@ -6796,8 +6794,8 @@ bool Style::drawComboBoxComplexControl(const QStyleOptionComplex *option, QPaint
             const AnimationMode mode(_animations->inputWidgetEngine().buttonAnimationMode(widget));
             const qreal opacity(_animations->inputWidgetEngine().buttonOpacity(widget));
 
-            // blend button color to the background
-            const QColor buttonColor(_helper->backgroundColor(palette.color(QPalette::Button), widget, rect.center()));
+            // use raw button color without window background blending
+            const QColor buttonColor(palette.color(QPalette::Button));
             const QRect slabRect(rect);
 
             if (flat) {
