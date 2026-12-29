@@ -17,8 +17,8 @@ namespace Oxygen
 //______________________________________________________________
 TabDemoWidget::TabDemoWidget(QWidget *parent)
     : DemoWidget(parent)
-    , _left(new QToolButton(nullptr))
-    , _right(new QToolButton(nullptr))
+    , _left(new QToolButton(this))
+    , _right(new QToolButton(this))
 {
     ui.setupUi(this);
     connect(ui.tabPositionComboBox, SIGNAL(currentIndexChanged(int)), SLOT(changeTabPosition(int)));
