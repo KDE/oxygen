@@ -8014,13 +8014,14 @@ void Style::renderScrollBarHandle(QPainter *painter,
     _helper->scrollHandle(color, glow).render(constRect, painter, TileSet::Full);
 
     // contents
-    const QColor mid(_helper->calcMidColor(color));
-    QLinearGradient gradient(rect.topLeft(), rect.bottomLeft());
-    gradient.setColorAt(0, color);
-    gradient.setColorAt(1, mid);
+    const QRect shapeRect(insideMargin(rect, 1));
+    const QColor top(KColorUtils::mix(color, Qt::white, 0.5));
+    QLinearGradient gradient(shapeRect.topLeft(), shapeRect.bottomLeft());
+    gradient.setColorAt(0, top);
+    gradient.setColorAt(1, color);
     painter->setPen(Qt::NoPen);
     painter->setBrush(gradient);
-    painter->drawRoundedRect(insideMargin(rect, 1), radius - 2, radius - 2);
+    painter->drawRoundedRect(shapeRect, radius - 2, radius - 2);
 
     // bevel pattern
     const QColor light(_helper->calcLightColor(color));
