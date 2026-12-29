@@ -225,7 +225,7 @@ void ButtonDemoWidget::iconSize(int index)
 //_____________________________________________________________
 void ButtonDemoWidget::installMenu(QToolButton *button)
 {
-    QMenu *menu = new QMenu();
+    QMenu *menu = new QMenu(button);
     menu->addAction(QIcon::fromTheme(QStringLiteral("document-new")), i18n("New"));
     menu->addAction(QIcon::fromTheme(QStringLiteral("document-open")), i18n("Open"));
     menu->addAction(QIcon::fromTheme(QStringLiteral("document-save")), i18n("Save"));
@@ -235,7 +235,7 @@ void ButtonDemoWidget::installMenu(QToolButton *button)
 //_____________________________________________________________
 void ButtonDemoWidget::installMenu(QPushButton *button)
 {
-    QMenu *menu = new QMenu();
+    QMenu *menu = new QMenu(button);
     menu->addAction(QIcon::fromTheme(QStringLiteral("document-new")), i18n("New"));
     menu->addAction(QIcon::fromTheme(QStringLiteral("document-open")), i18n("Open"));
     menu->addAction(QIcon::fromTheme(QStringLiteral("document-save")), i18n("Save"));
