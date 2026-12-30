@@ -1,3 +1,5 @@
+find_package(KF6 REQUIRED COMPONENTS IconThemes)
+
 set(oxygendecoration_config_SRCS
     oxygenanimationconfigwidget.cpp
     oxygenconfigwidget.cpp
