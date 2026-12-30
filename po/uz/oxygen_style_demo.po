@@ -521,7 +521,7 @@ msgstr "Freym"
 #: ui/oxygenframedemowidget.ui:104
 #, kde-format
 msgid "&Raised"
-msgstr "&Börtib çiqan"
+msgstr "&Börtib çiqqan"
 
 #. i18n: ectx: property (text), widget (QRadioButton, plainFrameRadioButton)
 #: ui/oxygenframedemowidget.ui:117

@@ -186,19 +186,19 @@ msgstr "Umumiy"
 #: ui/oxygenstyleconfig.ui:52
 #, kde-format
 msgid "Drag windows from titlebar only"
-msgstr "Oynalarni faqat sarlavha satridan sudrab ötiriş"
+msgstr "Oynalarni faqat sarlavha satridan sudrab köçiriş"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, _windowDragMode)
 #: ui/oxygenstyleconfig.ui:57
 #, kde-format
 msgid "Drag windows from titlebar, menubar and toolbars"
-msgstr "Oynalarni sarlavha, menyu va vositalar panelidan sudrab ötiriş"
+msgstr "Oynalarni sarlavha, menyu va vositalar panelidan sudrab köçiriş"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, _windowDragMode)
 #: ui/oxygenstyleconfig.ui:62
 #, kde-format
 msgid "Drag windows from all empty areas"
-msgstr "Oynalarni barça böş joylardan sudrab ötiriş"
+msgstr "Oynalarni barça böş joylardan sudrab köçiriş"
 
 #. i18n: ectx: property (text), widget (QLabel, _mnemonicsLabel)
 #: ui/oxygenstyleconfig.ui:70
